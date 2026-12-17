@@ -1,6 +1,6 @@
 {
   "name": "ai-brand-naming",
-  "displayName": "AI Brand Naming - Đề xuất tên thương hiệu và tên miền",
+  "displayName": "AI Brand Naming - Suggest brand names and check domain availability | Đề xuất tên thương hiệu và tên miền",
   "version": "1.0.0",
   "author": {
     "name": "Vietnam Enterprise Community Development Co., Ltd. (VBC)",
@@ -8,7 +8,7 @@
   },
   "repository": "https://github.com/vbc-official/ai-brand-naming",
   "homepage": "https://github.com/vbc-official/ai-brand-naming",
-  "description": "Đề xuất tên thương hiệu và tên miền. Dành cho Startup.",
+  "description": "Suggest brand names and check domain availability. Đề xuất tên thương hiệu và tên miền. Target: Startups / Startup.",
   "logo": "assets/icon.svg",
   "suggestedPrompts": [
     "Khi người dùng chuẩn bị ra mắt startup, sản phẩm mới, ứng dụng hoặc dòng sản phẩm nhánh cần đặt tên",

@@ -1,19 +1,20 @@
 # AI Brand Naming
 
-> **Đề xuất tên thương hiệu và tên miền.** - Dành cho **Startup** | Phân nhóm: **Ưu tiên #4 (AI Logo & Branding)** | Danh mục: `Business, Marketing`
+> **EN:** Suggest brand names and check domain availability | **VI:** Đề xuất tên thương hiệu và tên miền
+> **Target Users / Đối tượng:** Startups / Startup | **Group:** Priority #4 (AI Logo & Branding) | **Categories:** `Business, Marketing`
 
-Đề xuất tên thương hiệu và tên miền.
+Suggest brand names and check domain availability. Đề xuất tên thương hiệu và tên miền.
 
 ---
 
-## Khi nào sử dụng (When to Use)
+## When to Use / Khi nào sử dụng
 
 - Khi người dùng chuẩn bị ra mắt startup, sản phẩm mới, ứng dụng hoặc dòng sản phẩm nhánh cần đặt tên.
 - Khi tên dự kiến bị trùng tên miền, khó đọc hoặc dễ gây hiểu nhầm ngữ nghĩa khi phát âm.
 - Khi cần phân loại, chấm điểm các phương án tên theo tiêu chí thương mại, tên miền (`.vn`, `.com`, `.ai`) và khả năng bảo hộ nhãn hiệu (Cục Sở hữu trí tuệ - NOIP).
 - Khi cần rà soát lại danh sách tên nội bộ đã nghĩ ra để loại bỏ rủi ro nói lái, trùng phát âm hoặc khó mở rộng quốc tế.
 
-## Quy trình thực hiện (Workflow)
+## Workflow / Quy trình thực hiện
 
 1. Tạo Ý tưởng theo 5 Naming Frameworks
 2. Kiểm tra Ngữ âm & Thanh điệu Việt-Anh (Phonetic & Tone Check)
@@ -21,30 +22,30 @@
 4. Checklist Sàng lọc Sở hữu trí tuệ (IP / Trademark Screening)
 5. Chấm điểm & Chốt Phương án (Scoring Rubric)
 
-## Tài liệu bên trong
+## Inside This Skill / Tài liệu bên trong
 
-- [skills/ai-brand-naming/SKILL.md](./skills/ai-brand-naming/SKILL.md) - Hướng dẫn vận hành, Smart Defaults, cấu trúc đầu ra và Checklist kiểm chứng.
-- [skills/ai-brand-naming/references/templates.md](./skills/ai-brand-naming/references/templates.md) - Biểu mẫu copy-ready & ví dụ thực tế tiếng Việt.
+- [skills/ai-brand-naming/SKILL.md](./skills/ai-brand-naming/SKILL.md) - Operating manual, Smart Defaults, output blueprint, and validation checklist.
+- [skills/ai-brand-naming/references/templates.md](./skills/ai-brand-naming/references/templates.md) - Copy-ready English & Vietnamese templates and worked examples.
 
 ---
 
-## Cài đặt (Installation)
+## Installation / Cài đặt
 
 ```bash
 git clone https://github.com/vbc-official/ai-brand-naming.git
 ```
 
-### Antigravity (dạng Plugin)
-Chép thư mục `ai-brand-naming/` vào:
+### Antigravity (Plugin)
+Copy `ai-brand-naming/` into your plugins directory / Chép thư mục `ai-brand-naming/` vào:
 - **Windows:** `%USERPROFILE%\.gemini\config\plugins\ai-brand-naming\`
 - **macOS / Linux:** `~/.gemini/config/plugins/ai-brand-naming/`
 
-### Antigravity / Gemini CLI / Claude Code / Codex / Cursor (dạng Skill độc lập)
-Chép thư mục `skills/ai-brand-naming/` vào thư mục skills tương ứng (`~/.gemini/config/skills/`, `~/.claude/skills/`, hoặc `.agents/skills/` trong dự án).
+### Antigravity / Gemini CLI / Claude Code / Codex / Cursor (Standalone Skill)
+Copy `skills/ai-brand-naming/` into `~/.gemini/config/skills/`, `~/.claude/skills/`, or `.agents/skills/` in your project.
 
 ---
 
-## Giấy phép
+## License / Giấy phép
 
-Phát hành theo giấy phép **[MIT License](./LICENSE)** - Copyright (c) 2026 Vietnam Enterprise Community Development Co., Ltd. (Cộng đồng Doanh nghiệp Việt Nam).
-Thuộc bộ sưu tập [vbc-official/ai-skills](https://github.com/vbc-official/ai-skills).
+Released under the **[MIT License](./LICENSE)** - Copyright (c) 2026 Vietnam Enterprise Community Development Co., Ltd. (VBC).
+Part of [vbc-official/ai-skills](https://github.com/vbc-official/ai-skills).

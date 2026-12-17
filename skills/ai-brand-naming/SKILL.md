@@ -14,6 +14,8 @@ metadata:
 
 # AI Brand Naming
 
+> **Language Rule / Quy tắc ngôn ngữ:** Respond in the user's language (English or Vietnamese) or bilingually when requested.
+
 Kỹ năng này giúp startup và doanh nghiệp mới xây dựng danh sách tên thương hiệu có chiến lược, dễ đọc - dễ nhớ trên cả tiếng Việt lẫn tiếng Anh, đồng bộ cấu trúc tên miền/social handle và giảm thiểu rủi ro trùng lặp nhãn hiệu trước khi đăng ký bảo hộ.
 
 ## Khi nào kích hoạt (When to Use)
