@@ -12,15 +12,15 @@ metadata:
   version: "1.0.0"
 ---
 
-# AI Brand Naming (AI-16)
+# AI Brand Naming
 
-Kỹ năng này giúp startup và doanh nghiệp mới xây dựng danh sách tên thương hiệu có chiến lược, dễ đọc – dễ nhớ trên cả tiếng Việt lẫn tiếng Anh, đồng bộ cấu trúc tên miền/social handle và giảm thiểu rủi ro trùng lặp nhãn hiệu trước khi đăng ký bảo hộ.
+Kỹ năng này giúp startup và doanh nghiệp mới xây dựng danh sách tên thương hiệu có chiến lược, dễ đọc - dễ nhớ trên cả tiếng Việt lẫn tiếng Anh, đồng bộ cấu trúc tên miền/social handle và giảm thiểu rủi ro trùng lặp nhãn hiệu trước khi đăng ký bảo hộ.
 
 ## Khi nào kích hoạt (When to Use)
 
 - Khi người dùng chuẩn bị ra mắt startup, sản phẩm mới, ứng dụng hoặc dòng sản phẩm nhánh cần đặt tên.
 - Khi tên dự kiến bị trùng tên miền, khó đọc hoặc dễ gây hiểu nhầm ngữ nghĩa khi phát âm.
-- Khi cần phân loại, chấm điểm các phương án tên theo tiêu chí thương mại, tên miền (`.vn`, `.com`, `.ai`) và khả năng bảo hộ nhãn hiệu (Cục Sở hữu trí tuệ — NOIP).
+- Khi cần phân loại, chấm điểm các phương án tên theo tiêu chí thương mại, tên miền (`.vn`, `.com`, `.ai`) và khả năng bảo hộ nhãn hiệu (Cục Sở hữu trí tuệ - NOIP).
 - Khi cần rà soát lại danh sách tên nội bộ đã nghĩ ra để loại bỏ rủi ro nói lái, trùng phát âm hoặc khó mở rộng quốc tế.
 
 ## Thông tin đầu vào & Khai thác ngữ cảnh (Inputs & Smart Defaults)
@@ -30,13 +30,13 @@ Thu thập 5 yếu tố định vị; nếu thiếu, áp dụng **Smart Defaults
 1. **Lĩnh vực & Sản phẩm cốt lõi** *(Bắt buộc)*: Mô tả ngắn gọn sản phẩm/dịch vụ giải quyết vấn đề gì và cho ai.
 2. **Thị trường mục tiêu & Ngôn ngữ** *(Default: Việt Nam là chính, sẵn sàng mở rộng Đông Nam Á/Quốc tế)*: Quyết định tỷ trọng tên thuần Việt, Hán-Việt hay tiếng Anh/Lai ghép.
 3. **Tính cách & Cảm xúc muốn truyền tải** *(Default: Hiện đại, Tin cậy, Dễ tiếp cận)*: Định hướng âm sắc (âm mở nhẹ nhàng vs. âm bật mạnh mẽ).
-4. **Phong cách tên mong muốn** *(Default: Hỗn hợp giữa Suggestive và Compound, 2–3 âm tiết)*: Tránh tên quá dài (>12 ký tự) gây khó nhớ.
+4. **Phong cách tên mong muốn** *(Default: Hỗn hợp giữa Suggestive và Compound, 2-3 âm tiết)*: Tránh tên quá dài (>12 ký tự) gây khó nhớ.
 5. **Từ khóa cấm / Bắt buộc** *(Default: Không có)*: Các từ khóa muốn lồng ghép hoặc muốn né tránh theo ngành.
 
 ## Quy trình thực hiện chuẩn (Step-by-Step Workflow)
 
 ### Bước 1: Tạo Ý tưởng theo 5 Naming Frameworks
-Đề xuất ít nhất **10–15 phương án** chia đều qua 5 khung đặt tên chuẩn:
+Đề xuất ít nhất **10-15 phương án** chia đều qua 5 khung đặt tên chuẩn:
 
 1. **Descriptive (Mô tả trực diện)**: Nói thẳng công dụng/ngành hàng (dễ hiểu ngay, nhưng khó đăng ký bảo hộ độc quyền nếu quá chung chung).
 2. **Suggestive (Gợi mở/Ẩn dụ)**: Gợi lên lợi ích, trải nghiệm hoặc hình ảnh liên quan (cân bằng tốt nhất giữa chi phí truyền thông và khả năng bảo hộ).
@@ -44,16 +44,16 @@ Thu thập 5 yếu tố định vị; nếu thiếu, áp dụng **Smart Defaults
 4. **Compound (Từ ghép)**: Kết hợp 2 từ có nghĩa (Việt-Việt, Anh-Anh, hoặc Việt-Anh có vần điệu).
 5. **Acronym / Portmanteau (Viết tắt / Trộn âm)**: Ghép phần đầu-đuôi của 2 từ khóa cốt lõi thành 1 từ ngắn gọn.
 
-### Bước 2: Kiểm tra Ngữ âm & Thanh điệu Việt–Anh (Phonetic & Tone Check)
+### Bước 2: Kiểm tra Ngữ âm & Thanh điệu Việt-Anh (Phonetic & Tone Check)
 Sàng lọc mọi ứng viên qua 4 bộ lọc thực tế:
 
 - **Kiểm tra nghĩa xấu / nói lái (Slang & Pun Check)**: Đọc lướt nhanh, nói lái tiếng Việt (ghép âm đầu-cuối) và kiểm tra nghĩa lóng tiếng Anh để loại bỏ từ nhạy cảm hoặc gây cười ngoài ý muốn.
-- **Độ dài & Số âm tiết**: Ưu tiên **2–3 âm tiết** (5–10 ký tự), dễ viết chính tả ngay khi nghe qua điện thoại ("radio test" — không phải đánh vần từng chữ cái).
+- **Độ dài & Số âm tiết**: Ưu tiên **2-3 âm tiết** (5-10 ký tự), dễ viết chính tả ngay khi nghe qua điện thoại ("radio test" - không phải đánh vần từng chữ cái).
 - **Thanh điệu tiếng Việt**: Cân bằng thanh bằng (ngang/huyền) và thanh trắc (sắc/nặng) để tên có nhịp điệu vang, tránh chuỗi thanh nặng hoặc dấu hỏi/ngã liên tiếp gây khó đọc và dễ nhầm khi gõ tên miền không dấu.
 - **Phát âm quốc tế**: Người không nói tiếng Việt có đọc gần đúng không? Tránh các tổ hợp dễ đọc sai như `ng-` ở đầu hoặc quá nhiều phụ âm kề nhau.
 
 ### Bước 3: Lập Ma trận Tên miền & Social Handle
-Với top 5–6 tên xuất sắc nhất, xây dựng mẫu kiểm tra khả năng sở hữu (domain patterns):
+Với top 5-6 tên xuất sắc nhất, xây dựng mẫu kiểm tra khả năng sở hữu (domain patterns):
 
 - **Tên miền ưu tiên tại Việt Nam & Quốc tế**:
   - `.vn` và `.com.vn`: Bắt buộc ưu tiên nếu khách hàng chính ở Việt Nam (tăng độ tin cậy pháp lý).
@@ -83,10 +83,10 @@ Hướng dẫn người dùng tự tra cứu sơ bộ trước khi chi tiền th
 - **Kiểm tra trùng lặp phát âm & ngữ nghĩa**: Nhãn hiệu phát âm giống hệt hoặc dịch nghĩa tương đương với nhãn hiệu đã đăng ký trong cùng nhóm ngành vẫn có nguy cơ bị từ chối.
 
 ### Bước 5: Chấm điểm & Chốt Phương án (Scoring Rubric)
-Đánh giá Top 5 ứng viên trên thang điểm 1–5 theo 4 tiêu chí:
+Đánh giá Top 5 ứng viên trên thang điểm 1-5 theo 4 tiêu chí:
 
 1. **Dễ nhớ (Memorability)**
-2. **Ngữ âm Việt–Anh (Phonetics)**
+2. **Ngữ âm Việt-Anh (Phonetics)**
 3. **Tiềm năng Tên miền (Domain Fit)**
 4. **Khả năng Bảo hộ SHTT (Trademarkability)**
 
@@ -98,10 +98,10 @@ Trình bày kết quả rõ ràng theo 5 phần:
 
 1. **Tóm tắt Tiêu chí Đặt tên**
    - Ngành hàng, phân khúc khách hàng, ngôn ngữ ưu tiên và các Smart Defaults đã áp dụng.
-2. **Bảng Đề xuất 10–15 Tên Thương Hiệu**
-   - Chia đều theo 5 Framework, kèm giải thích ý nghĩa cốt lõi và nhận xét ngữ âm Việt–Anh.
+2. **Bảng Đề xuất 10-15 Tên Thương Hiệu**
+   - Chia đều theo 5 Framework, kèm giải thích ý nghĩa cốt lõi và nhận xét ngữ âm Việt-Anh.
 3. **Top 5 Ứng viên Xuất sắc & Bảng Chấm điểm**
-   - Bảng chấm điểm chi tiết theo 4 tiêu chí thang 1–5 (Dễ nhớ, Ngữ âm, Domain, Bảo hộ).
+   - Bảng chấm điểm chi tiết theo 4 tiêu chí thang 1-5 (Dễ nhớ, Ngữ âm, Domain, Bảo hộ).
 4. **Kế hoạch Tên miền & Social Handle**
    - Cú pháp kiểm tra `.vn`, `.com.vn`, `.com`, `.ai`, phương án fallback và social handle đồng nhất.
 5. **Checklist Tra cứu Nhãn hiệu (Cục SHTT / Nice Class)**
@@ -112,7 +112,7 @@ Trình bày kết quả rõ ràng theo 5 phần:
 Trước khi gửi kết quả cho người dùng, kiểm tra lại toàn bộ danh sách:
 
 - [ ] Đã có đủ phương án trải rộng trên các framework (Descriptive, Suggestive, Abstract, Compound, Acronym) chưa?
-- [ ] Tất cả tên đề xuất đã vượt qua bài kiểm tra ngữ âm Việt–Anh (không nói lái ra nghĩa xấu, dễ đọc qua điện thoại) chưa?
-- [ ] Không cam kết sai sự thật rằng tên miền hoặc nhãn hiệu "chắc chắn còn trống" — luôn ghi rõ đây là *gợi ý mẫu kiểm tra* và hướng dẫn công cụ tra cứu thực tế?
+- [ ] Tất cả tên đề xuất đã vượt qua bài kiểm tra ngữ âm Việt-Anh (không nói lái ra nghĩa xấu, dễ đọc qua điện thoại) chưa?
+- [ ] Không cam kết sai sự thật rằng tên miền hoặc nhãn hiệu "chắc chắn còn trống" - luôn ghi rõ đây là *gợi ý mẫu kiểm tra* và hướng dẫn công cụ tra cứu thực tế?
 - [ ] Đã chỉ rõ nhóm ngành Nice Classification gợi ý khi tra cứu Cục SHTT (NOIP) chưa?
 - [ ] Đã tham chiếu và sử dụng đúng mẫu tại [references/templates.md](./references/templates.md) chưa?

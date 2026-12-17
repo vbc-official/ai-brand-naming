@@ -1,4 +1,4 @@
-# Templates & Worked Example — AI Brand Naming (AI-16)
+# Templates & Worked Example - AI Brand Naming
 
 Tài liệu này cung cấp các mẫu bảng đánh giá tên thương hiệu, checklist tra cứu và một ví dụ hoàn chỉnh bằng tiếng Việt cho kỹ năng `ai-brand-naming`.
 
@@ -25,8 +25,8 @@ Tài liệu này cung cấp các mẫu bảng đánh giá tên thương hiệu, 
    - Nhóm chính: [Ví dụ: Nhóm 42 - SaaS / Phần mềm]
    - Nhóm liên quan: [Ví dụ: Nhóm 35 - Quảng cáo, TMĐT]
 2. **Tra cứu trùng lặp sơ bộ**:
-   - [ ] Cổng thông tin Cục SHTT Việt Nam (`wipopublish.ipvietnam.gov.vn`) — tìm theo chữ + phát âm tương tự.
-   - [ ] Google / App Store / Facebook — kiểm tra có doanh nghiệp cùng ngành đang dùng tên thương mại này chưa.
+   - [ ] Cổng thông tin Cục SHTT Việt Nam (`wipopublish.ipvietnam.gov.vn`) - tìm theo chữ + phát âm tương tự.
+   - [ ] Google / App Store / Facebook - kiểm tra có doanh nghiệp cùng ngành đang dùng tên thương mại này chưa.
 3. **Kiểm tra Tên miền & Pháp nhân**:
    - [ ] Kiểm tra `.vn` / `.com.vn` tại nhà đăng ký VNNIC (ví dụ: iNET, MatBao, PA Vietnam).
    - [ ] Kiểm tra `.com` / `.ai` tại ICANN / Cloudflare / Namecheap.
@@ -41,7 +41,7 @@ Tài liệu này cung cấp các mẫu bảng đánh giá tên thương hiệu, 
 ## Worked Example (Tiếng Việt): Startup Nền tảng AI Quản lý Chi tiêu Cá nhân
 
 ### 1. Bối cảnh & Đầu vào
-- **Sản phẩm**: Ứng dụng AI tự động đọc hóa đơn, phân loại chi tiêu và nhắc tiết kiệm cho người trẻ Việt Nam (22–35 tuổi).
+- **Sản phẩm**: Ứng dụng AI tự động đọc hóa đơn, phân loại chi tiêu và nhắc tiết kiệm cho người trẻ Việt Nam (22-35 tuổi).
 - **Tính cách**: Thông minh, Gần gũi, Đáng tin cậy.
 - **Thị trường**: Việt Nam (ưu tiên tên miền `.vn` / `.com` / `.ai`).
 
@@ -50,7 +50,7 @@ Tài liệu này cung cấp các mẫu bảng đánh giá tên thương hiệu, 
 2. **SổTay** *(Descriptive/Compound)*: Quen thuộc, gần gũi; nên ghép thêm hậu tố như `SổTay AI` để tăng tính phân biệt.
 3. **TiềnTỉnh** *(Suggestive / Alliteration)*: Chơi chữ láy âm `T-T`, gợi ý trạng thái "tỉnh táo về tài chính". Rất dễ nhớ, không có nghĩa xấu khi nói lái.
 4. **FinVibe** *(Compound Anh-Anh)*: Gọn (7 ký tự), hợp gu Gen Z, phát âm dễ trên cả tiếng Việt và tiếng Anh.
-5. **Ketty** *(Suggestive / Invented)*: Biến thể từ *Két* + đuôi *-ty* thân thiện như trợ lý ảo — thanh bằng nhẹ, dễ đăng ký nhãn hiệu và tên miền `.ai` / `.vn`.
+5. **Ketty** *(Suggestive / Invented)*: Biến thể từ *Két* + đuôi *-ty* thân thiện như trợ lý ảo - thanh bằng nhẹ, dễ đăng ký nhãn hiệu và tên miền `.ai` / `.vn`.
 
 ### 3. Bảng Chấm điểm & Gợi ý Domain (Top 3)
 | Tên | Ngữ âm (1-5) | Radio Test | Bảo hộ SHTT | Domain gợi ý | Social Handle |
