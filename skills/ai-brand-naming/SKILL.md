@@ -1,15 +1,7 @@
 ---
 name: ai-brand-naming
-description: Đề xuất tên thương hiệu, kiểm tra ngữ âm Việt-Anh, gợi ý tên miền (.vn, .com.vn, .com, .ai), social handle và sàng lọc rủi ro sở hữu trí tuệ (Cục SHTT/NOIP) cho startup.
-metadata:
-  code: AI-16
-  title: "AI Brand Naming"
-  group: "Tiềm năng"
-  priority: 4
-  score: 4
-  target_users: "Startup"
-  menu_categories: ["Business", "Marketing"]
-  version: "1.0.0"
+description: >-
+  Use when applying AI Brand Naming: Đề xuất tên thương hiệu, kiểm tra ngữ âm Việt-Anh, gợi ý tên miền (.vn, .com.vn, .com, .ai), social handle và sàng lọc rủi ro sở hữu trí tuệ (Cục SHTT/NOIP) cho startup.
 ---
 
 # AI Brand Naming
