@@ -1,7 +1,7 @@
 ---
 name: ai-brand-naming
 description: >-
-  Use when applying AI Brand Naming: Đề xuất tên thương hiệu, kiểm tra ngữ âm Việt-Anh, gợi ý tên miền (.vn, .com.vn, .com, .ai), social handle và sàng lọc rủi ro sở hữu trí tuệ (Cục SHTT/NOIP) cho startup.
+  Use when you need to suggest brand names and check domain availability | Kích hoạt khi cần đề xuất tên thương hiệu và tên miền.
 ---
 
 # AI Brand Naming

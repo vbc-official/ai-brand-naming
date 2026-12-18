@@ -8,7 +8,7 @@
   },
   "repository": "https://github.com/vbc-official/ai-brand-naming",
   "homepage": "https://github.com/vbc-official",
-  "description": "Suggest brand names and check domain availability. Đề xuất tên thương hiệu và tên miền. Target: Startups / Startup.",
+  "description": "Suggest brand names and check domain availability | Đề xuất tên thương hiệu và tên miền",
   "logo": "assets/icon.svg",
   "suggestedPrompts": [
     "Khi người dùng chuẩn bị ra mắt startup, sản phẩm mới, ứng dụng hoặc dòng sản phẩm nhánh cần đặt tên",

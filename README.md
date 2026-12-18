@@ -55,6 +55,14 @@ Copy `skills/ai-brand-naming/` into `~/.gemini/config/skills/`, `~/.claude/skill
 - *"Khi tên dự kiến bị trùng tên miền, khó đọc hoặc dễ gây hiểu nhầm ngữ nghĩa khi phát âm"*
 - *"Khi cần phân loại, chấm điểm các phương án tên theo tiêu chí thương mại, tên miền (.vn, .com, .ai) và khả năng bảo hộ nhãn hiệu (Cục Sở hữu trí tuệ - NOIP)"*
 
+## English Overview & Agent Prompts
+
+- **Summary:** Suggest brand names and check domain availability
+- **Target Audience:** Startups
+- **Operating Manual:** See [skills/ai-brand-naming/SKILL.md](./skills/ai-brand-naming/SKILL.md) for full English/Vietnamese instructions, smart defaults, and validation checklists.
+- **Sample English Prompts:**
+- *"Use ai-brand-naming to suggest brand names and check domain availability."*
+
 ---
 
 ## License / Giấy phép
